@@ -1,0 +1,46 @@
+body {
+    background: linear-gradient(135deg, #74ebd5, #9face6);
+    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+h1 {
+    color: #fff;
+}
+
+.list-group-item {
+    font-size: 18px;
+    padding: 15px 20px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.list-group-item:hover {
+    background-color: #0d6efd;
+    color: white;
+    transform: translateX(8px);
+}
+
+.input-group {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.form-control {
+    padding: 12px;
+}
+
+.input-group-text {
+    background: white;
+}
+
+#itemList {
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+#noResult {
+    font-weight: bold;
+    font-size: 18px;
+}
